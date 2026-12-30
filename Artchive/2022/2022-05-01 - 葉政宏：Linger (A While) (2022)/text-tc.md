@@ -1,11 +1,14 @@
 # 葉政宏：Linger (A While) (2022)
 
-```
-Exh: "Linger (A While)"
-ExhPeriod: "2022-03-26 - 2022-05-01"
-Space: "Hidden Space"
-Artists: 
-- "葉政宏 Masahiro Nakamura"
+```json
+{
+  "Exh": { "en": "Linger (A While)" },
+  "ExhPeriod": "2022-03-26 - 2022-05-01",
+  "Space": { "en": "Hidden Space" },
+  "Artists": [
+    { "tc": "葉政宏", "sc": "叶政宏", "en": "Masahiro Nakamura" }
+  ]
+}
 ```
 
 ---

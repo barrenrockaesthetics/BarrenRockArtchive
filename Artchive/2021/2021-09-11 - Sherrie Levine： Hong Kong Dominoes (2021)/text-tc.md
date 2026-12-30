@@ -1,11 +1,14 @@
 # Sherrie Levine: Hong Kong Dominoes (2021)
 
-```
-Exh: "Sherrie Levine: Hong Kong Dominoes"
-ExhPeriod: "2021.09.04 - 2021.10.13"
-Space: "David Zwirner, Hong Kong"
-Artists: 
-- "Sherrie Levine"
+```json
+{
+  "Exh": { "en": "Sherrie Levine: Hong Kong Dominoes" },
+  "ExhPeriod": "2021.09.04 - 2021.10.13",
+  "Space": { "en": "David Zwirner, Hong Kong" },
+  "Artists": [
+    { "en": "Sherrie Levine" }
+  ]
+}
 ```
 
 ---

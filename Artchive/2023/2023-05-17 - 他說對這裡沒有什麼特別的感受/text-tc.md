@@ -1,11 +1,14 @@
 # 他說對這裡沒有什麼特別的感受
 
-```
-Exh: "山頭故事 HILLTOP"
-ExhPeriod: "2023-05-06 - 2023-05-27"
-Space: "嘉圖 Grotto Fine Art"
-Artists: 
-- "方梓亮 Argus FONG"
+```json
+{
+  "Exh": { "tc": "山頭故事", "sc": "山头故事", "en": "HILLTOP" },
+  "ExhPeriod": "2023-05-06 - 2023-05-27",
+  "Space": { "tc": "嘉圖", "sc": "嘉图", "en": "Grotto Fine Art" },
+  "Artists": [
+    { "tc": "方梓亮", "sc": "方梓亮", "en": "Argus FONG" }
+  ]
+}
 ```
 
 ---

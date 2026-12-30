@@ -1,11 +1,14 @@
 # 江上越：一期一會 (Whitestone, 2021)
 
-```
-Exh: "江上越：一期一會 Etsu Egami: Ichigo Ichie"
-ExhPeriod: "2021-08-05 - 2021-08-24"
-Space: "Whitestone Gallery, Hong Kong"
-Artists: 
-- "江上越 Etsu Egami"
+```json
+{
+  "Exh": { "tc": "江上越：一期一會", "sc": "江上越：一期一会", "en": "Etsu Egami: Ichigo Ichie" },
+  "ExhPeriod": "2021-08-05 - 2021-08-24",
+  "Space": { "en": "Whitestone Gallery, Hong Kong" },
+  "Artists": [
+    { "tc": "江上越", "sc": "江上越", "en": "Etsu Egami" }
+  ]
+}
 ```
 
 ---

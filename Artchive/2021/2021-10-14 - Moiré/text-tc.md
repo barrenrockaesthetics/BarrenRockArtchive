@@ -1,11 +1,14 @@
 # Moiré
 
-```
-Exh: "Moiré"
-ExhPeriod: "2021.10.03 - 2021.10.28"
-Space: "Yrellag Gallery"
-Artists: 
-- "莫鎧靖 Silvester Mok"
+```json
+{
+  "Exh": { "en": "Moiré" },
+  "ExhPeriod": "2021.10.03 - 2021.10.28",
+  "Space": { "en": "Yrellag Gallery" },
+  "Artists": [
+    { "tc": "莫鎧靖", "sc": "莫铠靖", "en": "Silvester Mok" }
+  ]
+}
 ```
 
 ---

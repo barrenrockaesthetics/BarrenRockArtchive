@@ -1,11 +1,14 @@
 # 和光同塵
 
-```
-Perf: "和光同塵"
-Artists: 
-- "611"
-- "曾永曦 Wilson Tsang"
-- "黃衍仁 Wong Hin Yan"
+```json
+{
+  "Perf": { "tc": "和光同塵", "sc": "和光同尘" },
+  "Artists": [
+    { "en": "611" },
+    { "tc": "曾永曦", "sc": "曾永曦", "en": "Wilson Tsang" },
+    { "tc": "黃衍仁", "sc": "黄衍仁", "en": "Wong Hin Yan" }
+  ]
+}
 ```
 
 ---

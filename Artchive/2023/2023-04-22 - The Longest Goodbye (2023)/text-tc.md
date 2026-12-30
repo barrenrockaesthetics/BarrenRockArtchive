@@ -1,10 +1,13 @@
 # The Longest Goodbye (2023)
 
-```
-Film: "The Longest Goodbye"
-FilmYear: "2023"
-Directors: 
-- "Ido Mizrahy"
+```json
+{
+  "Film": { "en": "The Longest Goodbye" },
+  "FilmYear": "2023",
+  "Directors": [
+    { "en": "Ido Mizrahy" }
+  ]
+}
 ```
 
 ---

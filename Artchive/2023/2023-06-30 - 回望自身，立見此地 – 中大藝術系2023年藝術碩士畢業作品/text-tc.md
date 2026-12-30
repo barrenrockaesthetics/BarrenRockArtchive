@@ -1,15 +1,18 @@
 # 回望自身，立見此地 – 中大藝術系2023年藝術碩士畢業作品
 
-```
-Exh: "中大藝術2023：藝術碩士畢業展 The Art of CUHK 2023:M.F.A. Graduate Exhibition"
-ExhPeriod: "2023-06-24 - 2023-07-05"
-Space: "香港中文大學本部文物館展廳一 Gallery I, Art Museum, the Chinese University of Hong Kong"
-Artists: 
-- "鄧啟耀"
-- "劉家俊"
-- "鄭虹"
-- "張喆"
-- "陳庭"
+```json
+{
+  "Exh": { "tc": "中大藝術2023：藝術碩士畢業展", "sc": "中大艺术2023：艺术硕士毕业展", "en": "The Art of CUHK 2023:M.F.A. Graduate Exhibition" },
+  "ExhPeriod": "2023-06-24 - 2023-07-05",
+  "Space": { "tc": "香港中文大學本部文物館展廳一", "sc": "香港中文大学本部文物馆展厅一", "en": "Gallery I, Art Museum, the Chinese University of Hong Kong" },
+  "Artists": [
+    { "tc": "鄧啟耀", "sc": "邓启耀" },
+    { "tc": "劉家俊", "sc": "刘家俊" },
+    { "tc": "鄭虹", "sc": "郑虹" },
+    { "tc": "張喆", "sc": "张喆" },
+    { "tc": "陳庭", "sc": "陈庭" }
+  ]
+}
 ```
 
 ---

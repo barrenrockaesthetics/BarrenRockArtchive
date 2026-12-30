@@ -1,11 +1,14 @@
 # 下垂眼皮前有些田顯影了
 
-```
-Exh: "黃慧心個展「下垂眼皮的陰影裏有些田」"
-ExhPeriod: "2023-12-07 - 2024-01-07"
-Space: "張靜蘭實驗畫廊 Diana Cheung Experimental Gallery"
-Artists: 
-- "黃慧心 Winsome Dumalagan WONG"
+```json
+{
+  "Exh": { "tc": "黃慧心個展「下垂眼皮的陰影裏有些田」", "sc": "黄慧心个展「下垂眼皮的阴影里有些田」" },
+  "ExhPeriod": "2023-12-07 - 2024-01-07",
+  "Space": { "tc": "張靜蘭實驗畫廊", "sc": "张静兰实验画廊", "en": "Diana Cheung Experimental Gallery" },
+  "Artists": [
+    { "tc": "黃慧心", "sc": "黄慧心", "en": "Winsome Dumalagan WONG" }
+  ]
+}
 ```
 
 ---

@@ -1,10 +1,13 @@
 # Afire (2023)
 
-```
-Film: "火灼的天空 Afire"
-FilmYear: "2023"
-Directors: 
-- "Christian Petzold"
+```json
+{
+  "Film": { "tc": "火灼的天空", "sc": "火灼的天空", "en": "Afire" },
+  "FilmYear": "2023",
+  "Directors": [
+    { "en": "Christian Petzold" }
+  ]
+}
 ```
 
 ---

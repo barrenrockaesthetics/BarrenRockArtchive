@@ -1,7 +1,9 @@
 # Tempé Art Space Last Day
 
-```
-Venue: "Tempé Art Space"
+```json
+{
+  "Venue": { "en": "Tempé Art Space" }
+}
 ```
 
 ---

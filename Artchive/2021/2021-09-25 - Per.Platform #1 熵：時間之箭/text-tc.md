@@ -1,12 +1,15 @@
 # Per.Platform #1 熵：時間之箭～
 
-```
-Perf: "Per.Platform #1 熵：時間之箭～"
-Venue: "135 YCS"
-PerfDay: "2021.09.25"
-Artists: 
-- "謝曉陽 Milo TSE"
-- "楊小芳 YEUNG Siu Fong"
+```json
+{
+  "Perf": { "tc": "Per.Platform #1 熵：時間之箭～", "sc": "Per.Platform #1 熵：时间之箭～" },
+  "Venue": { "en": "135 YCS" },
+  "PerfDay": "2021.09.25",
+  "Artists": [
+    { "tc": "謝曉陽", "sc": "谢晓阳", "en": "Milo TSE" },
+    { "tc": "楊小芳", "sc": "杨小芳", "en": "YEUNG Siu Fong" }
+  ]
+}
 ```
 
 ---

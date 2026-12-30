@@ -1,10 +1,13 @@
 # Au revoir — Petite Maman
 
-```
-Film: "Petite Maman"
-FilmYear: "2021"
-Directors: 
-- "Céline Sciamma"
+```json
+{
+  "Film": { "en": "Petite Maman" },
+  "FilmYear": "2021",
+  "Directors": [
+    { "en": "Céline Sciamma" }
+  ]
+}
 ```
 
 ---

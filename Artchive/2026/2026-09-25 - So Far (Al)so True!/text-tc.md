@@ -1,17 +1,21 @@
 # So Far (Al)so True!
 
-```
-Exh: "So Far So True"
-ExhPeriod: "2026.08.28 - 2026.09.27"
-Space: "賽馬會創意藝術中心L0藝廊 L0 Gallery, JCCAC"
-Curators: 
-- "小東 Siu Tung Venus"
-Artists:
-- "小東 Siu Tung Venus"
-- "蟻穎琳 NGAI Wing Lam"
-- "謝銘思 Macy TSE Ming Sze"
-- "王嘉淳 Guyshawn WONG"
-- "忻慧姸 Winnie YAN Wai Yin"
+```json
+{
+  "Exh": { "en": "So Far So True" },
+  "ExhPeriod": "2026.08.28 - 2026.09.27",
+  "Space": { "tc": "賽馬會創意藝術中心L0藝廊", "sc": "赛马会创意艺术中心L0艺廊", "en": "L0 Gallery, JCCAC" },
+  "Curators": [
+    { "tc": "小東", "sc": "小东", "en": "Siu Tung Venus" }
+  ],
+  "Artists": [
+    { "tc": "小東", "sc": "小东", "en": "Siu Tung Venus" },
+    { "tc": "蟻穎琳", "sc": "蚁颖琳", "en": "NGAI Wing Lam" },
+    { "tc": "謝銘思", "sc": "谢铭思", "en": "Macy TSE Ming Sze" },
+    { "tc": "王嘉淳", "sc": "王嘉淳", "en": "Guyshawn WONG" },
+    { "tc": "忻慧姸", "sc": "忻慧妍", "en": "Winnie YAN Wai Yin" }
+  ]
+}
 ```
 
 ---

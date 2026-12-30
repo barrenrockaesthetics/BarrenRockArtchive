@@ -1,9 +1,12 @@
 # （給自己的）藝術評論倫理學
 
-```
-Journal: "Curatography Issue 5 － 策展倫理學 Ethics of Curating https://curatography.org/ethics-of-curating/"
-Author :
-- "陳孟熙 CHAN Meng Shi"
+```json
+{
+  "Journal": { "tc": "Curatography Issue 5 － 策展倫理學 https://curatography.org/ethics-of-curating/", "sc": "Curatography Issue 5 － 策展伦理学 https://curatography.org/ethics-of-curating/", "en": "Curatography Issue 5 － Ethics of Curating https://curatography.org/ethics-of-curating/" },
+  "Author": [
+    { "tc": "陳孟熙", "sc": "陈孟熙", "en": "CHAN Meng Shi" }
+  ]
+}
 ```
 
 ---

@@ -1,15 +1,18 @@
 # and still they move
 
-```
-Exh: "香港浸會大學視覺藝術院本科畢業展 2023 — and still they move AVA BA GRAD SHOW 2023 — and still they move"
-ExhPeriod: "2023-06-03 - 2023-06-25"
-Space: "浸會大學視覺藝術院啟德校園 Kai Tak Campus, HKBU"
-Artists: 
-- "甄穎聰"
-- "王采薈"
-- "郭海怡"
-- "鄧頌螢"
-...
+```json
+{
+  "Exh": { "tc": "香港浸會大學視覺藝術院本科畢業展 2023 — and still they move", "sc": "香港浸会大学视觉艺术院本科毕业展 2023 — and still they move", "en": "AVA BA GRAD SHOW 2023 — and still they move" },
+  "ExhPeriod": "2023-06-03 - 2023-06-25",
+  "Space": { "tc": "浸會大學視覺藝術院啟德校園", "sc": "浸会大学视觉艺术院启德校园", "en": "Kai Tak Campus, HKBU" },
+  "Artists": [
+    { "tc": "甄穎聰", "sc": "甄颖聪" },
+    { "tc": "王采薈", "sc": "王采荟" },
+    { "tc": "郭海怡", "sc": "郭海怡" },
+    { "tc": "鄧頌螢", "sc": "邓颂萤" },
+    { "tc": "及其他", "sc": "及其他", "en": "and others" }
+  ]
+}
 ```
 
 ---

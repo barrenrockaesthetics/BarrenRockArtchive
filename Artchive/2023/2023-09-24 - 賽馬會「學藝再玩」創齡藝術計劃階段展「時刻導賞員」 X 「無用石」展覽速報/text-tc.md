@@ -1,13 +1,16 @@
 # 賽馬會「學藝再玩」創齡藝術計劃階段展「時刻導賞員」 X 「無用石」展覽速報
 
-```
-Exh: "賽馬會「學藝再玩」創齡藝術計劃階段展 "Art is "Try" JC Artistry Creative Aging Projector Show"
-ExhPeriod: "2023-09-23 - 2023-10-02"
-Space: "賽馬會創意藝術中心L1藝廊 L1 Gallery, JCCAC"
-Curators:
-- "張艾婷 Zip CHEUNG"
-- "梁展峰 Jeff LEUNG Chin Fung"
-- "丁穎筃 Vivian TING"
+```json
+{
+  "Exh": { "tc": "賽馬會「學藝再玩」創齡藝術計劃階段展", "sc": "赛马会「学艺再玩」创龄艺术计划阶段展", "en": "Art is \"Try\" JC Artistry Creative Aging Projector Show" },
+  "ExhPeriod": "2023-09-23 - 2023-10-02",
+  "Space": { "tc": "賽馬會創意藝術中心L1藝廊", "sc": "赛马会创意艺术中心L1艺廊", "en": "L1 Gallery, JCCAC" },
+  "Curators": [
+    { "tc": "張艾婷", "sc": "张艾婷", "en": "Zip CHEUNG" },
+    { "tc": "梁展峰", "sc": "梁展峰", "en": "Jeff LEUNG Chin Fung" },
+    { "tc": "丁穎筃", "sc": "丁颖筃", "en": "Vivian TING" }
+  ]
+}
 ```
 
 ---

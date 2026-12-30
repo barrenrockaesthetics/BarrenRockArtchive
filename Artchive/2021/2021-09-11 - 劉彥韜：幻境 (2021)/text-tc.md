@@ -1,11 +1,14 @@
 # 幻境 (2021)
 
-```
-Exh: "幻境"
-ExhPeriod: "2021.09.11 - 2021-09-11"
-Space: "Art Projects Gallery"
-Artists: 
-- "劉彥韜 Lewis LAU"
+```json
+{
+  "Exh": { "tc": "幻境", "sc": "幻境" },
+  "ExhPeriod": "2021.09.11 - 2021-09-11",
+  "Space": { "en": "Art Projects Gallery" },
+  "Artists": [
+    { "tc": "劉彥韜", "sc": "刘彦韬", "en": "Lewis LAU" }
+  ]
+}
 ```
 
 ---

@@ -1,11 +1,14 @@
 ### (Trust/Trap)
 
-```
-Exh: "Perfect Sense Chris Shen — Solo Exhibition"
-ExhPeriod: "2022-04-25 - 2022-05-31"
-Space: "Current Plans"
-Artists: 
-- "Chris SHEN"
+```json
+{
+  "Exh": { "en": "Perfect Sense Chris Shen — Solo Exhibition" },
+  "ExhPeriod": "2022-04-25 - 2022-05-31",
+  "Space": { "en": "Current Plans" },
+  "Artists": [
+    { "en": "Chris SHEN" }
+  ]
+}
 ```
 
 ---

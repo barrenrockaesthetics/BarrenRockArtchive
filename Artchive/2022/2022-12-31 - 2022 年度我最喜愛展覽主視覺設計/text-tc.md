@@ -1,23 +1,32 @@
 # 2022 年度我最喜愛展覽主視覺設計
 
+```json
+{
+  "DesignItem": { "tc": "不能承受的輕 (2022) 主視覺", "sc": "不能承受的轻 (2022) 主视觉" },
+  "DesignYear": "2022",
+  "Designers": [
+    { "en": "for&st" }
+  ]
+}
 ```
-DesignItem: "不能承受的輕 (2022) 主視覺"
-DesignYear: "2022"
-Designers: 
-- "for&st"
+```json
+{
+  "DesignItem": { "tc": "你恢復得像我們之間從來沒有發生過一樣 (2022) 主視覺", "sc": "你恢复得像我们之间从来没有发生过一样 (2022) 主视觉" },
+  "DesignYear": "2022",
+  "Designers": [
+    { "tc": "雞髀打人", "sc": "鸡髀打人", "en": "Gabby and Darren" },
+    { "en": "Landescape 1823" }
+  ]
+}
 ```
-```
-DesignItem: "你恢復得像我們之間從來沒有發生過一樣 (2022) 主視覺"
-DesignYear: "2022"
-Designers: 
-- "雞髀打人 Gabby and Darren"
-- "Landescape 1823"
-```
-```
-DesignItem: "(原味) (2022) 主視覺"
-DesignYear: "2022"
-Designers: 
-- "梁曉盈 Roma LEUNG"
+```json
+{
+  "DesignItem": { "tc": "(原味) (2022) 主視覺", "sc": "(原味) (2022) 主视觉" },
+  "DesignYear": "2022",
+  "Designers": [
+    { "tc": "梁曉盈", "sc": "梁晓盈", "en": "Roma LEUNG" }
+  ]
+}
 ```
 ---
 ### ♥ 01

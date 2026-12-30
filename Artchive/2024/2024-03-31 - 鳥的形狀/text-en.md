@@ -1,16 +1,20 @@
 # Bird of Shape
 
-```
-Exh: "Bird of Shape - A Non-Solo of Ivy Ma, in association with Carol Chow, Man Mei To and June Wong"
-ExhPeriod: "2024.03.01 - 2024.03.29"
-Space: "Tangent Projects"
-Curators: 
-- "Jamsen Law"
-Artists: 
-- "Ivy Ma"
-- "Carol Chow"
-- "Man Mei To"
-- "June Wong"
+```json
+{
+  "Exh": { "en": "Bird of Shape - A Non-Solo of Ivy Ma, in association with Carol Chow, Man Mei To and June Wong" },
+  "ExhPeriod": "2024.03.01 - 2024.03.29",
+  "Space": { "en": "Tangent Projects" },
+  "Curators": [
+    { "en": "Jamsen Law" }
+  ],
+  "Artists": [
+    { "tc": "馬琼珠", "sc": "马琼珠", "en": "Ivy Ma" },
+    { "tc": "周佩霞", "sc": "周佩霞", "en": "Carol Chow" },
+    { "tc": "文美桃", "sc": "文美桃", "en": "Man Mei To" },
+    { "tc": "黃小玲", "sc": "黄小玲", "en": "June Wong" }
+  ]
+}
 ```
 
 ---

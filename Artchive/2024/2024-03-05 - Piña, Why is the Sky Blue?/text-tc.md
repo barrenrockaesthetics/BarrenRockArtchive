@@ -1,13 +1,16 @@
 # Piña, Why is the Sky Blue?
 
-```
-Exh: "青蛇：女性中心的生態學"
-ExhPeriod: "2023.12.20 - 2024.04.01"
-Space: "大館賽馬會藝方 Tai Kwun JC Contemporary"
-Artwork: "Piña, Why is the Sky Blue?"
-Artists: 
-- "Stephanie Comilang"
-- "Simon Speiser"
+```json
+{
+  "Exh": { "tc": "青蛇：女性中心的生態學", "sc": "青蛇：女性中心的生态学" },
+  "ExhPeriod": "2023.12.20 - 2024.04.01",
+  "Space": { "tc": "大館賽馬會藝方", "sc": "大馆赛马会艺方", "en": "Tai Kwun JC Contemporary" },
+  "Artwork": { "en": "Piña, Why is the Sky Blue?" },
+  "Artists": [
+    { "en": "Stephanie Comilang" },
+    { "en": "Simon Speiser" }
+  ]
+}
 ```
 
 ---

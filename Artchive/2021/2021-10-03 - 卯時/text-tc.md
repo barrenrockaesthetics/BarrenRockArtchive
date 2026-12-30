@@ -1,11 +1,14 @@
 # 卯時
 
-```
-Exh: "《卯時》唐潔宜個展 “0500 – 0700” A SOLO EXHIBITION BY KIT YEE TONG"
-ExhPeriod: "2021.09.14 - 2021.10.03"
-Space: "光影作坊 Lumenvisum"
-Artists: 
-- "唐潔宜 TONG Kit Yee"
+```json
+{
+  "Exh": { "tc": "《卯時》唐潔宜個展", "sc": "《卯时》唐洁宜个展", "en": "“0500 – 0700” A SOLO EXHIBITION BY KIT YEE TONG" },
+  "ExhPeriod": "2021.09.14 - 2021.10.03",
+  "Space": { "tc": "光影作坊", "sc": "光影作坊", "en": "Lumenvisum" },
+  "Artists": [
+    { "tc": "唐潔宜", "sc": "唐洁宜", "en": "TONG Kit Yee" }
+  ]
+}
 ```
 
 ---

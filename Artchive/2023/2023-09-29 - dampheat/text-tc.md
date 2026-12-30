@@ -1,7 +1,9 @@
 # 尋人：以評論練習找尋香港當代藝術觀眾
 
-```
-Publication: "濕熱–香港藝文態度 Damp Heat: Hong Kong Art Writing Attitude"
+```json
+{
+  "Publication": { "tc": "濕熱–香港藝文態度", "sc": "湿热–香港艺文态度", "en": "Damp Heat: Hong Kong Art Writing Attitude" }
+}
 ```
 
 ---

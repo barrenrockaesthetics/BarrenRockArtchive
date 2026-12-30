@@ -1,11 +1,14 @@
 # seeing the inside of eyeballs
 
-```
-Exh: "It Has to Be Apart It Has to Be Alone"
-ExhPeriod: "2023-01-05 - 2023-01-29"
-Space: "ACO Art Space"
-Artists: 
-- "Jessie Tam"
+```json
+{
+  "Exh": { "en": "It Has to Be Apart It Has to Be Alone" },
+  "ExhPeriod": "2023-01-05 - 2023-01-29",
+  "Space": { "en": "ACO Art Space" },
+  "Artists": [
+    { "en": "Jessie Tam" }
+  ]
+}
 ```
 
 ---

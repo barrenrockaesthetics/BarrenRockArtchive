@@ -1,12 +1,15 @@
 # 李瓊蝶：石頭（2023）
 
-```
-Perf: "Per.Platform 4 Hong Kong x BASE"
-Venue: "BASE"
-Artwork: "石頭"
-PerfDay: "2023.04.15"
-Artists: 
-- "李瓊蝶 Milla Lee"
+```json
+{
+  "Perf": { "en": "Per.Platform 4 Hong Kong x BASE" },
+  "Venue": { "en": "BASE" },
+  "Artwork": { "tc": "石頭", "sc": "石头" },
+  "PerfDay": "2023.04.15",
+  "Artists": [
+    { "tc": "李瓊蝶", "sc": "李琼蝶", "en": "Milla Lee" }
+  ]
+}
 ```
 
 ---

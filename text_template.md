@@ -1,61 +1,77 @@
 <!-- Title of the text -->
 # Title
-<!-- <!-- Info section: This section contains all information of the exhibition(s)/ film(s)/ Music (shows)/ design item(s) the text is writing about. For all text and naming, they should be bilingual if possible, in TC and then EN, for example: "'titleTC'&&' '&&'titleEN'" or "'ArtistTC'&&' '&&'ArtistEN'.-->
+<!-- <!-- Info section: This section contains all information of the exhibition(s)/ film(s)/ Music (shows)/ design item(s) the text is writing about. Each info block is JSON. Every name is split by language: "tc" (Traditional Chinese), "sc" (Simplified Chinese), "en" (English / original Latin-script name). Leave out a language that has no name (do not write an empty string); dates and years stay plain strings. Inside a value, write a double quote as \". No comma after the last item. See content_rules.md §4.2. -->
 
 <!-- (1) IF the text is about exhibition(s), it needs to include these fields: Exh, ExhPeriod, Venue, Artists, Curators (#optional) -->
-```
-Exh: "Exhtitle"
-ExhPeriod: "ExhStartDate - ExhEndDate"
-Space: "Artspace"
-Artists: 
-- "Artist1"
-- "Artist2"
-- "Artist3"
-Curators: 
-- "Curator1"
-- "Curator2"
-- "Curator3"
+```json
+{
+  "Exh": { "tc": "ExhTC", "sc": "ExhSC", "en": "ExhEN" },
+  "ExhPeriod": "ExhStartDate - ExhEndDate",
+  "Space": { "tc": "SpaceTC", "sc": "SpaceSC", "en": "SpaceEN" },
+  "Artists": [
+    { "tc": "Artist1TC", "sc": "Artist1SC", "en": "Artist1EN" },
+    { "tc": "Artist2TC", "sc": "Artist2SC", "en": "Artist2EN" },
+    { "tc": "Artist3TC", "sc": "Artist3SC", "en": "Artist3EN" }
+  ],
+  "Curators": [
+    { "tc": "Curator1TC", "sc": "Curator1SC", "en": "Curator1EN" },
+    { "tc": "Curator2TC", "sc": "Curator2SC", "en": "Curator2EN" },
+    { "tc": "Curator3TC", "sc": "Curator3SC", "en": "Curator3EN" }
+  ]
+}
 ```
 <!-- (2) IF the text is about a film, it needs to include these fields: Film, FilmYear, Directors -->
-```
-Film: "Film"
-FilmYear: "FilmYear"
-Directors:
-- "Director1"
-- "Director2"
+```json
+{
+  "Film": { "tc": "FilmTC", "sc": "FilmSC", "en": "FilmEN" },
+  "FilmYear": "FilmYear",
+  "Directors": [
+    { "tc": "Director1TC", "sc": "Director1SC", "en": "Director1EN" },
+    { "tc": "Director2TC", "sc": "Director2SC", "en": "Director2EN" }
+  ]
+}
 ```
 <!-- (3) IF the text is about a music show or performance, it needs to include these fields: Perf, PerfDay (#optional), Venue (#optional) Artists -->
-```
-Perf: "Perf"
-Venue: "Venue"
-PerfDay: "PerfDay"
-Artists: 
-- "Artist1"
-- "Artist2"
-- "Artist3"
+```json
+{
+  "Perf": { "tc": "PerfTC", "sc": "PerfSC", "en": "PerfEN" },
+  "Venue": { "tc": "VenueTC", "sc": "VenueSC", "en": "VenueEN" },
+  "PerfDay": "PerfDay",
+  "Artists": [
+    { "tc": "Artist1TC", "sc": "Artist1SC", "en": "Artist1EN" },
+    { "tc": "Artist2TC", "sc": "Artist2SC", "en": "Artist2EN" },
+    { "tc": "Artist3TC", "sc": "Artist3SC", "en": "Artist3EN" }
+  ]
+}
 ```
 <!-- (4) IF the text is about an album, it needs to include these fields: Album, AlbumYear, Artists -->
-```
-Album: "Album"
-AlbumYear: "Album"
-Artists: 
-- "Artist1"
-- "Artist2"
-- "Artist3"
+```json
+{
+  "Album": { "tc": "AlbumTC", "sc": "AlbumSC", "en": "AlbumEN" },
+  "AlbumYear": "AlbumYear",
+  "Artists": [
+    { "tc": "Artist1TC", "sc": "Artist1SC", "en": "Artist1EN" },
+    { "tc": "Artist2TC", "sc": "Artist2SC", "en": "Artist2EN" },
+    { "tc": "Artist3TC", "sc": "Artist3SC", "en": "Artist3EN" }
+  ]
+}
 ```
 <!-- (5) IF the text is about a design piece, it needs to include these fields: DesignItem, DesignYear, Designers -->
-```
-DesignItem: "DesignItem"
-DesignYear: "DesignYear"
-Designers:
-- "Designer1"
-- "Designer2"
+```json
+{
+  "DesignItem": { "tc": "DesignItemTC", "sc": "DesignItemSC", "en": "DesignItemEN" },
+  "DesignYear": "DesignYear",
+  "Designers": [
+    { "tc": "Designer1TC", "sc": "Designer1SC", "en": "Designer1EN" },
+    { "tc": "Designer2TC", "sc": "Designer2SC", "en": "Designer2EN" }
+  ]
+}
 ```
 <!-- (6) There could be other possible formats. Please flat it if there are something missing. -->
 
 <!-- in case the text is referring to 2 or more exhibitions, or films, or etc., add one separate ``` block per exhibition (do not merge them into one block) -->
-<!-- ```
-info: "info"
+<!-- ```json
+{ "info": { "tc": "infoTC", "sc": "infoSC", "en": "infoEN" } }
 ``` -->
 
 <!-- divider to start the main text -->

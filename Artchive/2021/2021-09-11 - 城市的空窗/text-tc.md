@@ -1,16 +1,20 @@
 # 城市的空窗
 
-```
-Exh: "空窗期"
-ExhPeriod: "2021.08.29 - 2021.09.12"
-Space: "arthome"
-Artists: 
-- "李慧鳳 Pion LEE"
-- "香建峰 Alex HEUNG"
-- "黃淑賢 Elaine WONG"
-Curators: 
-- "曾明輝 Kazaf TSANG"
-- "黃御 Kelly WONG"
+```json
+{
+  "Exh": { "tc": "空窗期", "sc": "空窗期" },
+  "ExhPeriod": "2021.08.29 - 2021.09.12",
+  "Space": { "en": "arthome" },
+  "Artists": [
+    { "tc": "李慧鳳", "sc": "李慧凤", "en": "Pion LEE" },
+    { "tc": "香建峰", "sc": "香建峰", "en": "Alex HEUNG" },
+    { "tc": "黃淑賢", "sc": "黄淑贤", "en": "Elaine WONG" }
+  ],
+  "Curators": [
+    { "tc": "曾明輝", "sc": "曾明辉", "en": "Kazaf TSANG" },
+    { "tc": "黃御", "sc": "黄御", "en": "Kelly WONG" }
+  ]
+}
 ```
 
 ---

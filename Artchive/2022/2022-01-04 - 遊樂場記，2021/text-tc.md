@@ -1,23 +1,30 @@
 # 遊樂場記，2021
 
+```json
+{
+  "Exh": { "en": "antiplayground" },
+  "ExhPeriod": "2021-12-17 - 2021-12-17",
+  "Space": { "en": "Soho Yard Gallery" },
+  "Performance": { "tc": "antiplayground Lecture Performance 演／講", "sc": "antiplayground Lecture Performance 演／讲", "en": "antiplayground Lecture Performance" },
+  "Artists": [
+    { "tc": "鹽叔＠好青年荼毒室 - 哲學部", "sc": "盐叔＠好青年荼毒室 - 哲学部", "en": "Chun-Yin Yeung, Uncle Salt @corrupttheyouth" },
+    { "en": "Cong Quartet" }
+  ],
+  "Creators": [
+    { "tc": "趙朗天", "sc": "赵朗天", "en": "Alain CHIU" },
+    { "tc": "何映宜", "sc": "何映宜", "en": "HO Ying Yi" }
+  ]
+}
 ```
-Exh: "antiplayground"
-ExhPeriod: "2021-12-17 - 2021-12-17"
-Space: "Soho Yard Gallery"
-Performance: "antiplayground Lecture Performance 演／講"
-Artists:
-- "鹽叔＠好青年荼毒室 - 哲學部 Chun-Yin Yeung, Uncle Salt @corrupttheyouth"
-- "Cong Quartet"
-Creators: 
-- "趙朗天 Alain CHIU"
-- "何映宜 HO Ying Yi"
-```
-```
-Exh: "我們的抽象遊戲地景 Our Abstract Playscapes"
-ExhPeriod: "2021-12-23 - 2022-01-09"
-Space: "香港兆基創意書院展覽廳 HKSC Gallery"
-Curators: 
-- "樊樂怡 Helen FAN"
+```json
+{
+  "Exh": { "tc": "我們的抽象遊戲地景", "sc": "我们的抽象游戏地景", "en": "Our Abstract Playscapes" },
+  "ExhPeriod": "2021-12-23 - 2022-01-09",
+  "Space": { "tc": "香港兆基創意書院展覽廳", "sc": "香港兆基创意书院展览厅", "en": "HKSC Gallery" },
+  "Curators": [
+    { "tc": "樊樂怡", "sc": "樊乐怡", "en": "Helen FAN" }
+  ]
+}
 ```
 
 ---

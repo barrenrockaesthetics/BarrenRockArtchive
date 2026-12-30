@@ -1,18 +1,24 @@
 # 水泥城市
 
+```json
+{
+  "Exh": { "tc": "未知的香港粗獷主義", "sc": "未知的香港粗犷主义", "en": "BRUTAL! - Unknown Brutalism Architecture in Hong Kong" },
+  "ExhPeriod": "2021.09.03 - 2021-09-17",
+  "Space": { "en": "openground" },
+  "Artists": [
+    { "tc": "香港粗獷建築研究團隊", "sc": "香港粗犷建筑研究团队", "en": "HK Brutalism Architecture Research Team" }
+  ]
+}
 ```
-Exh: "未知的香港粗獷主義 BRUTAL! - Unknown Brutalism Architecture in Hong Kong"
-ExhPeriod: "2021.09.03 - 2021-09-17"
-Space: "openground"
-Artists: 
-- "香港粗獷建築研究團隊 HK Brutalism Architecture Research Team"
-```
-```
-Exh: "踱步水泥上 Pacing Cement"
-ExhPeriod: "2021.09.06 - 2021.09.27"
-Space: "艺鵠 ACO Art Space"
-Artists: 
-- "李心怡 LEE Sum Yi Sami"
+```json
+{
+  "Exh": { "tc": "踱步水泥上", "sc": "踱步水泥上", "en": "Pacing Cement" },
+  "ExhPeriod": "2021.09.06 - 2021.09.27",
+  "Space": { "tc": "艺鵠", "sc": "艺鹄", "en": "ACO Art Space" },
+  "Artists": [
+    { "tc": "李心怡", "sc": "李心怡", "en": "LEE Sum Yi Sami" }
+  ]
+}
 ```
 
 ---

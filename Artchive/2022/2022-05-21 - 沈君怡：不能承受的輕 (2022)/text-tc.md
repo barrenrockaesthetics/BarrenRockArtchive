@@ -1,11 +1,14 @@
 # 沈君怡：不能承受的輕 (2022)
 
-```
-Exh: "不能承受的輕"
-ExhPeriod: "2022-05-16 - 2022-06-04"
-Space: "Grotto Fine Art"
-Artists: 
-- "沈君怡 SHUM Kwan Yi"
+```json
+{
+  "Exh": { "tc": "不能承受的輕", "sc": "不能承受的轻" },
+  "ExhPeriod": "2022-05-16 - 2022-06-04",
+  "Space": { "en": "Grotto Fine Art" },
+  "Artists": [
+    { "tc": "沈君怡", "sc": "沈君怡", "en": "SHUM Kwan Yi" }
+  ]
+}
 ```
 
 ---

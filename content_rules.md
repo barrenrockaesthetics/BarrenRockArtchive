@@ -50,44 +50,76 @@ Body structure:
 
 ### 4.2 New/current format (`text_template.md`)
 
-Legacy top-of-file YAML front matter (`title`/`date`/`original_url`, §4.1) is kept as-is for provenance when present. Exhibition/film/performance/etc. metadata itself lives in a plain fenced code block in the body, right after the `# Title` — not real YAML front matter, by deliberate choice, so it stays easy to hand-edit/read; it just needs to be internally consistent enough to script against later. All fields are optional — include only what's known. **The venue field name depends on content type** (confirmed across the archive, not a typo):
+Legacy top-of-file YAML front matter (`title`/`date`/`original_url`, §4.1) is kept as-is for provenance when present. Exhibition/film/performance/etc. metadata itself lives in a fenced ` ```json ` block right after the `# Title`, so it renders cleanly on GitHub and can be parsed directly by the website build. (Until 2026-12-30 these were YAML-style blocks with TC and EN joined in one string; every entry has been converted.) All fields are optional — include only what's known. **The venue field name depends on content type** (confirmed across the archive, not a typo):
 
-```
-# Exhibition — venue field is "Space"
-Exh: "title"
-ExhPeriod: "ExhStartDate - ExhEndDate"
-Space: "Artspace"
-Artists: 
-- "Artist1"
-- "Artist2"
-Curators: 
-- "Curator1"
+Exhibition — venue field is `Space`:
 
-# Film
-Film: "Film"
-FilmYear: "FilmYear"
-Directors:
-- "Director1"
-
-# Performance / music show — venue field is "Venue"
-Perf: "Perf"
-Venue: "Venue"
-PerfDay: "PerfDay"
-Artists:
-- "Artist1"
-
-# Design piece
-DesignItem: "DesignItem"
-DesignYear: "DesignYear"
-Designers:
-- "Designer1"
+```json
+{
+  "Exh": { "tc": "ExhTC", "sc": "ExhSC", "en": "ExhEN" },
+  "ExhPeriod": "ExhStartDate - ExhEndDate",
+  "Space": { "tc": "SpaceTC", "sc": "SpaceSC", "en": "SpaceEN" },
+  "Artists": [
+    { "tc": "Artist1TC", "sc": "Artist1SC", "en": "Artist1EN" },
+    { "tc": "Artist2TC", "sc": "Artist2SC", "en": "Artist2EN" }
+  ],
+  "Curators": [
+    { "tc": "Curator1TC", "sc": "Curator1SC", "en": "Curator1EN" }
+  ]
+}
 ```
 
-- Exhibitions use `Space` (e.g. `Space: "大館賽馬會藝方 Tai Kwun JC Contemporary"`); performances use `Venue` (e.g. `Venue: "大館 F Hall, Tai Kwun"`) — the two block shapes are genuinely different, not a naming slip.
+Film:
+
+```json
+{
+  "Film": { "tc": "FilmTC", "sc": "FilmSC", "en": "FilmEN" },
+  "FilmYear": "FilmYear",
+  "Directors": [
+    { "tc": "Director1TC", "sc": "Director1SC", "en": "Director1EN" }
+  ]
+}
+```
+
+Performance / music show — venue field is `Venue`:
+
+```json
+{
+  "Perf": { "tc": "PerfTC", "sc": "PerfSC", "en": "PerfEN" },
+  "Venue": { "tc": "VenueTC", "sc": "VenueSC", "en": "VenueEN" },
+  "PerfDay": "PerfDay",
+  "Artists": [
+    { "tc": "Artist1TC", "sc": "Artist1SC", "en": "Artist1EN" }
+  ]
+}
+```
+
+Design piece:
+
+```json
+{
+  "DesignItem": { "tc": "DesignItemTC", "sc": "DesignItemSC", "en": "DesignItemEN" },
+  "DesignYear": "DesignYear",
+  "Designers": [
+    { "tc": "Designer1TC", "sc": "Designer1SC", "en": "Designer1EN" }
+  ]
+}
+```
+
+**Language rules for the JSON values:**
+
+- Every name (titles, spaces/venues, people, artworks) is an object with up to three keys, matching the file suffixes: `tc` (Traditional Chinese), `sc` (Simplified Chinese), `en` (English, or the original Latin-script name). People and other list fields are arrays of these objects.
+- Leave out a language that has no known name — no empty strings, and never invent a translation. `sc` is a character conversion of `tc`, so the two always appear together.
+- When the website needs a language that is missing, fall back: TC page `tc` → `en`; SC page `sc` → `en`; EN page `en` → `tc`.
+- Dates and years (`ExhPeriod`, `FilmYear`, `PerfDay`, `DesignYear`, `AlbumYear`) are plain strings, the same in every language.
+- All `text-*.md` files of one entry carry all the languages, not just their own.
+- It must be valid JSON: `\"` for a double quote inside a value, no comma after the last item, no comments.
+
+- Exhibitions use `Space` (e.g. 大館賽馬會藝方 Tai Kwun JC Contemporary); performances use `Venue` (e.g. 大館 F Hall, Tai Kwun) — the two block shapes are genuinely different, not a naming slip.
 - `ExhPeriod`/`PerfDay` aren't normalized to one date format in practice: dash ranges (`"2021-04-23 - 2021-08-01"`), dot ranges (`"2023.11.29 - 2023.12.12"`), and single dot-dates for one-day shows (`"2022.05.21"`) all appear.
 - `Perf`/`PerfDay`/`Venue` are real and in active use (e.g. `2023-02-03 - 和光同塵`, `2021-10-31 - After Enso`), but every field beyond the type marker (`Perf`/`Exh`/`Film`/...) and `Artists` is optional — some `Perf` entries have no `Venue`/`PerfDay` at all.
 - `DesignItem`/`DesignYear`/`Designers` are used (once so far: `2022-12-31 - 2022 年度我最喜愛展覽主視覺設計`). `Album`/`AlbumYear` are defined in `text_template.md` but not yet used by any entry.
-- If a piece covers 2+ exhibitions/films/performances, add one separate fenced block per item immediately after the first — never merge them into one block/list (e.g. `2021-09-29 - 水泥城市` and `2023-12-31 - 墨洗／安全島` each carry two `Exh` blocks, each with its own `Curators`/`Space`).
+- If a piece covers 2+ exhibitions/films/performances, add one separate ` ```json ` block per item immediately after the first — never merge them into one block/list (e.g. `2021-09-29 - 水泥城市` and `2023-12-31 - 墨洗／安全島` each carry two `Exh` blocks, each with its own `Curators`/`Space`).
 
 Body (per `text_template.md`):
 1. `# Title`
@@ -101,6 +133,37 @@ Body (per `text_template.md`):
 Only reformat existing captions/citations into this footnote structure where the artwork/reference data is already present in the text (title, artist, year) — never fabricate a caption or citation for an image that was never captioned in the original.
 
 This is a superset of the older archived-entry schema — new entries should follow `text_template.md`, saved as `text-tc.md`/`text-en.md` inside `Artchive/YYYY/YYYY-MM-DD - <Title>/` (§2), not the older `index-*.md` pattern.
+
+### 4.3 Field display names (website labels)
+
+Display labels for each info-block field, for use when building the website. **The field keys inside the entries never change**: every `text-tc.md`/`text-sc.md`/`text-en.md` keeps the English key in the first column, and the website swaps in the label for the page's language at render time.
+
+| Field key | 繁體中文 (TC) | 简体中文 (SC) | English (EN) |
+|---|---|---|---|
+| `Exh` | 展覽 | 展览 | Exhibition |
+| `ExhPeriod` | 展期 | 展期 | Exhibition Period |
+| `Space` | 藝術空間 | 艺术空间 | Art Space |
+| `Curators` | 策展人 | 策展人 | Curator(s) |
+| `Film` | 電影 | 电影 | Film |
+| `FilmYear` | 電影年份 | 电影年份 | Film Year |
+| `Directors` | 導演 | 导演 | Director(s) |
+| `Perf` | 演出 | 演出 | Performance |
+| `PerfDay` | 演出日期 | 演出日期 | Performance Date |
+| `Venue` | 場地 | 场地 | Venue |
+| `Album` | 專輯 | 专辑 | Album |
+| `AlbumYear` | 年份 | 年份 | Album Year |
+| `DesignItem` | 作品 | 作品 | Design Work |
+| `DesignYear` | 年份 | 年份 | Design Year |
+| `Designers` | 設計師 | 设计师 | Designer(s) |
+| `Artists` | 藝術家 | 艺术家 | Artist(s) |
+| `Creators` | 創作 | 创作 | Creator(s) |
+| `Author` | 作者 | 作者 | Author(s) |
+| `Artwork` / `Artworks` | 藝術作品 | 艺术作品 | Artwork(s) |
+| `Performance` | 演出 | 演出 | Performance |
+| `Publication` | 出版物 | 出版物 | Publication |
+| `Journal` | 期刊 | 期刊 | Journal |
+
+When an entry introduces a new field key, add a row here.
 
 ## 5. Language policy
 
@@ -202,6 +265,7 @@ All monthly `筆記合集` compilations have now been split into individual date
      - A trailing "other" field (anything else in the block, e.g. `Artwork`, `Performance`) is added after the 4, only if the line still fits under the length cap below.
      - Cap the whole info line (pipes, slashes and all) at 80 characters; if it would run over, truncate and close with `...` (drop the trailing "other" field first, then hard-truncate the 4-field version if it's still too long).
   - If a block has no title field at all (no `Exh`/`Film`/`Perf`/`DesignItem`/`Album`) but does have a people or space field on its own (e.g. an `Artists`-only or `Venue`-only block), still surface those rather than treating the segment as empty.
+- Names in the info line are written as `tc` then `en`, separated by a space (e.g. `墨城 Ink City`), or whichever one exists; `sc` is not shown.
 - Keep it minimal — this is a scannable index, not a synopsis; don't add commentary beyond what the info block already says.
 
 Example (from the real file):

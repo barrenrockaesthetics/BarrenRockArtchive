@@ -1,11 +1,14 @@
 # 謐靜的冥湖
 
-```
-Exh: "無以名狀 Vol. III — 歐律狄刻的謐息"
-ExhPeriod: "2023-11-07 - 2023-12-02"
-Space: "Touch Gallery"
-Artists: 
-- "劉杭霖 Avery LAU"
+```json
+{
+  "Exh": { "tc": "無以名狀 Vol. III — 歐律狄刻的謐息", "sc": "无以名状 Vol. III — 欧律狄刻的谧息" },
+  "ExhPeriod": "2023-11-07 - 2023-12-02",
+  "Space": { "en": "Touch Gallery" },
+  "Artists": [
+    { "tc": "劉杭霖", "sc": "刘杭霖", "en": "Avery LAU" }
+  ]
+}
 ```
 
 ---

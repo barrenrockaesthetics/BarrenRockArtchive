@@ -1,15 +1,18 @@
 # 子夜太陽
 
-```
-Exh: "子夜太陽"
-ExhPeriod: "2022-06-06 - 2022-06-29"
-Space: "WURE AREA"
-Artists: 
-- "陳凱慈 Nicole CHAN"
-- "陳靄欣 CHAN Oi Yan"
-- "鄭詠文 Van CHENG"
-- "盧棠棣 Vanessa LO"
-- "吳慧蘭 Gladys NG"
+```json
+{
+  "Exh": { "tc": "子夜太陽", "sc": "子夜太阳" },
+  "ExhPeriod": "2022-06-06 - 2022-06-29",
+  "Space": { "en": "WURE AREA" },
+  "Artists": [
+    { "tc": "陳凱慈", "sc": "陈凯慈", "en": "Nicole CHAN" },
+    { "tc": "陳靄欣", "sc": "陈霭欣", "en": "CHAN Oi Yan" },
+    { "tc": "鄭詠文", "sc": "郑咏文", "en": "Van CHENG" },
+    { "tc": "盧棠棣", "sc": "卢棠棣", "en": "Vanessa LO" },
+    { "tc": "吳慧蘭", "sc": "吴慧兰", "en": "Gladys NG" }
+  ]
+}
 ```
 
 ---

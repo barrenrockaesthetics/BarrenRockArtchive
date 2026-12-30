@@ -1,11 +1,14 @@
 # 過去／未來
 
-```
-Exh: "梁志和：過去的未來 Leung Chi Wo "Past-Future Tense"
-ExhPeriod: "2023-05-23 - 2023-07-08"
-Space: "刺點畫廊 Blindspot Gallery"
-Artists: 
-- "梁志和 Leung Chi Wo"
+```json
+{
+  "Exh": { "tc": "梁志和：過去的未來", "sc": "梁志和：过去的未来", "en": "Leung Chi Wo \"Past-Future Tense\"" },
+  "ExhPeriod": "2023-05-23 - 2023-07-08",
+  "Space": { "tc": "刺點畫廊", "sc": "刺点画廊", "en": "Blindspot Gallery" },
+  "Artists": [
+    { "tc": "梁志和", "sc": "梁志和", "en": "Leung Chi Wo" }
+  ]
+}
 ```
 
 ---

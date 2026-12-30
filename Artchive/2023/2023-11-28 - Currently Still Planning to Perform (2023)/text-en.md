@@ -1,30 +1,33 @@
 # Currently Still Planning to Perform
 
-```
-Perf: "Currently Still Planning to Perform"
-Venue: "Current Plans"
-PerfDay: "2023.11.24"
-Artists: 
-- "@currentplans"
-- "@per.flatform"
-- "@stilllive_official"
-- "@yukikobayashi0226"
-- "@chi_02.12"
-- "@sin.costansin"
-- "@kennethch0i"
-- "@mildmaia"
-- "@pengpeng.temple"
-- "@dan_mailbox"
-- "@yingmelody"
-- "@lum_vivian_"
-- "@monique_yim"
-- "@ash_bomb_ig"
-- "@floatingwik"
-- "@toi.yee"
-- "@pang_jing"
-- "@glochanglochan"
-- "@juuulie_may"
-- "@florencelamsoyue"
+```json
+{
+  "Perf": { "en": "Currently Still Planning to Perform" },
+  "Venue": { "en": "Current Plans" },
+  "PerfDay": "2023.11.24",
+  "Artists": [
+    { "en": "@currentplans" },
+    { "en": "@per.flatform" },
+    { "en": "@stilllive_official" },
+    { "en": "@yukikobayashi0226" },
+    { "en": "@chi_02.12" },
+    { "en": "@sin.costansin" },
+    { "en": "@kennethch0i" },
+    { "en": "@mildmaia" },
+    { "en": "@pengpeng.temple" },
+    { "en": "@dan_mailbox" },
+    { "en": "@yingmelody" },
+    { "en": "@lum_vivian_" },
+    { "en": "@monique_yim" },
+    { "en": "@ash_bomb_ig" },
+    { "en": "@floatingwik" },
+    { "en": "@toi.yee" },
+    { "en": "@pang_jing" },
+    { "en": "@glochanglochan" },
+    { "en": "@juuulie_may" },
+    { "en": "@florencelamsoyue" }
+  ]
+}
 ```
 
 ---

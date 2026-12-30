@@ -1,31 +1,35 @@
 # Currently Still Planning to Perform (2023)
 
-```
-Perf: "Currently Still Planning to Perform"
-Venue: "Current Plans"
-PerfDay: "2023.11.24"
-Artists: 
-- "小林勇輝 YUKI Kobayashi"
-- "何知穎 HO Chi Wing"
-- "汪倩 WONG Sin"
-- "Kenneth CHOI"
-- "馬賢 Maia MAH"
-- "碰碰廟宇 Peng Peng Temple"
-- "Dan"
-- "黎愷盈 Melodie LAI Hoi Ying "
-- "王穎琳 Vivian WONG Wing Lum"
-- "嚴穎嘉 Monique YIM"
-- "梁晞堯 Ashley LEUNG"
-- "馬域 MA Wik"
-- "吳玳誼 Doris NG Toi Yee"
-- "彭靖 PANG Jing"
-- "陳卓甄 Glo CHAN Cheuk Yan"
-- "Julie May"
-- "Florence LAM"
-Curators:
-- "Current Plans"
-- "Per.Platform"
-- "Stilllive"
+```json
+{
+  "Perf": { "en": "Currently Still Planning to Perform" },
+  "Venue": { "en": "Current Plans" },
+  "PerfDay": "2023.11.24",
+  "Artists": [
+    { "tc": "小林勇輝", "sc": "小林勇辉", "en": "YUKI Kobayashi" },
+    { "tc": "何知穎", "sc": "何知颖", "en": "HO Chi Wing" },
+    { "tc": "汪倩", "sc": "汪倩", "en": "WONG Sin" },
+    { "en": "Kenneth CHOI" },
+    { "tc": "馬賢", "sc": "马贤", "en": "Maia MAH" },
+    { "tc": "碰碰廟宇", "sc": "碰碰庙宇", "en": "Peng Peng Temple" },
+    { "en": "Dan" },
+    { "tc": "黎愷盈", "sc": "黎恺盈", "en": "Melodie LAI Hoi Ying" },
+    { "tc": "王穎琳", "sc": "王颖琳", "en": "Vivian WONG Wing Lum" },
+    { "tc": "嚴穎嘉", "sc": "严颖嘉", "en": "Monique YIM" },
+    { "tc": "梁晞堯", "sc": "梁晞尧", "en": "Ashley LEUNG" },
+    { "tc": "馬域", "sc": "马域", "en": "MA Wik" },
+    { "tc": "吳玳誼", "sc": "吴玳谊", "en": "Doris NG Toi Yee" },
+    { "tc": "彭靖", "sc": "彭靖", "en": "PANG Jing" },
+    { "tc": "陳卓甄", "sc": "陈卓甄", "en": "Glo CHAN Cheuk Yan" },
+    { "en": "Julie May" },
+    { "en": "Florence LAM" }
+  ],
+  "Curators": [
+    { "en": "Current Plans" },
+    { "en": "Per.Platform" },
+    { "en": "Stilllive" }
+  ]
+}
 ```
 
 ---

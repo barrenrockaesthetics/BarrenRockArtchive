@@ -1,11 +1,14 @@
 # Hey ／／／宇宙數據接收中```
 
-```
-Exh: "宇宙數據接收中"
-ExhPeriod: "2022-09-05 - 2023-01-02"
-Space: "油街實現 Oil Street Art Space"
-Artists: 
-- "傅至雅 Jessica FU"
+```json
+{
+  "Exh": { "tc": "宇宙數據接收中", "sc": "宇宙数据接收中" },
+  "ExhPeriod": "2022-09-05 - 2023-01-02",
+  "Space": { "tc": "油街實現", "sc": "油街实现", "en": "Oil Street Art Space" },
+  "Artists": [
+    { "tc": "傅至雅", "sc": "傅至雅", "en": "Jessica FU" }
+  ]
+}
 ```
 
 ---

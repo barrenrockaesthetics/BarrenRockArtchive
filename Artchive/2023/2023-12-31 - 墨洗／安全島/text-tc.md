@@ -1,24 +1,32 @@
 # 墨洗／安全島
 
+```json
+{
+  "Exh": { "tc": "水墨藝博2023—新水墨運動系列展覽II《努力再玩》", "sc": "水墨艺博2023—新水墨运动系列展览II《努力再玩》", "en": "Ink Asia 2023—Keep Up the Good Fun" },
+  "ExhPeriod": "2023-11-29 - 2023-12-12",
+  "Space": { "tc": "包氏畫廊", "sc": "包氏画廊", "en": "Pao Galleries" },
+  "Artwork": { "tc": "墨洗", "sc": "墨洗" },
+  "Artists": [
+    { "tc": "凌中雲", "sc": "凌中云", "en": "Kevin LING" }
+  ],
+  "Curators": [
+    { "tc": "阿三", "sc": "阿三", "en": "CHAN Sai Lok" }
+  ]
+}
 ```
-Exh: "水墨藝博2023—新水墨運動系列展覽II《努力再玩》 Ink Asia 2023—Keep Up the Good Fun"
-ExhPeriod: "2023-11-29 - 2023-12-12"
-Space: "包氏畫廊 Pao Galleries"
-Artwork: "墨洗"
-Artists: 
-- "凌中雲 Kevin LING"
-Curators: 
-- "阿三 CHAN Sai Lok"
-```
-```
-Exh: "未竟之狀 UNfinished: The Invisible Condition"
-ExhPeriod: "2023-11-25 - 2023-12-17"
-Space: "WURE AREA"
-Artwork: "安全島"
-Artists: 
-- "凌中雲 Kevin LING"
-Curators: 
-- "李曉婷 Christine LEE"
+```json
+{
+  "Exh": { "tc": "未竟之狀", "sc": "未竟之状", "en": "UNfinished: The Invisible Condition" },
+  "ExhPeriod": "2023-11-25 - 2023-12-17",
+  "Space": { "en": "WURE AREA" },
+  "Artwork": { "tc": "安全島", "sc": "安全岛" },
+  "Artists": [
+    { "tc": "凌中雲", "sc": "凌中云", "en": "Kevin LING" }
+  ],
+  "Curators": [
+    { "tc": "李曉婷", "sc": "李晓婷", "en": "Christine LEE" }
+  ]
+}
 ```
 
 ---

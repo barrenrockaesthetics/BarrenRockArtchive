@@ -1,18 +1,24 @@
 # 徐冰在香港：英文方塊字書法
 
+```json
+{
+  "Exh": { "tc": "徐冰在香港：想東想西──英文方塊字書法教室", "sc": "徐冰在香港：想东想西──英文方块字书法教室", "en": "Xu Bing in Hong Kong: Eying East, Wondering West — Square Word Calligraphy Classroom" },
+  "ExhPeriod": "2025-03-26 - 2025-07-30",
+  "Space": { "tc": "香港藝術館別館（下）", "sc": "香港艺术馆别馆（下）", "en": "The Wing (Lower), HKMOA" },
+  "Artists": [
+    { "tc": "徐冰", "sc": "徐冰", "en": "Xu Bing" }
+  ]
+}
 ```
-Exh: "徐冰在香港：想東想西──英文方塊字書法教室 Xu Bing in Hong Kong: Eying East, Wondering West — Square Word Calligraphy Classroom"
-ExhPeriod: "2025-03-26 - 2025-07-30"
-Space: "香港藝術館別館（下） The Wing (Lower), HKMOA"
-Artists: 
-- "徐冰 Xu Bing"
-```
-```
-Exh: "徐冰在香港：英文方塊字書法 邊走邊看──港鐵藝術 Xu Bing in Hong Kong: Square Word Calligraphy Loping and Looking — Art in MTR"
-ExhPeriod: "2025-03-26 - 2025-09-25"
-Space: "金鐘、上環、會展及灣仔港鐵站 "
-Artists: 
-- "徐冰 Xu Bing"
+```json
+{
+  "Exh": { "tc": "徐冰在香港：英文方塊字書法 邊走邊看──港鐵藝術", "sc": "徐冰在香港：英文方块字书法 边走边看──港铁艺术", "en": "Xu Bing in Hong Kong: Square Word Calligraphy Loping and Looking — Art in MTR" },
+  "ExhPeriod": "2025-03-26 - 2025-09-25",
+  "Space": { "tc": "金鐘、上環、會展及灣仔港鐵站", "sc": "金钟、上环、会展及湾仔港铁站" },
+  "Artists": [
+    { "tc": "徐冰", "sc": "徐冰", "en": "Xu Bing" }
+  ]
+}
 ```
 
 ---

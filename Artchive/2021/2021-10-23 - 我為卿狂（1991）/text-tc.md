@@ -1,10 +1,13 @@
 # 我為卿狂（1991）
 
-```
-Film: "我為卿狂"
-FilmYear: "1991"
-Directors: 
-- "何藩 HO Fan"
+```json
+{
+  "Film": { "tc": "我為卿狂", "sc": "我为卿狂" },
+  "FilmYear": "1991",
+  "Directors": [
+    { "tc": "何藩", "sc": "何藩", "en": "HO Fan" }
+  ]
+}
 ```
 
 ---

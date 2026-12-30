@@ -1,11 +1,14 @@
 # Dropped
 
-```
-Exh: "LOUIS NIXON: Dropped"
-ExhPeriod: "2021.09.30 - 2021.12.07"
-Space: "Osage Hong Kong"
-Artists: 
-- "Louis Max Nixon"
+```json
+{
+  "Exh": { "en": "LOUIS NIXON: Dropped" },
+  "ExhPeriod": "2021.09.30 - 2021.12.07",
+  "Space": { "en": "Osage Hong Kong" },
+  "Artists": [
+    { "en": "Louis Max Nixon" }
+  ]
+}
 ```
 
 ---

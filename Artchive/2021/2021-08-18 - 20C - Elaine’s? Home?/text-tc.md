@@ -1,10 +1,13 @@
 # 20C - Elaine’s? Home?
 
-```
-Exh: "Non solo by nProjekt: 20C"
-ExhPeriod: "2021.08.06 - 2021.08.29"
-Artists: 
-- "黃淑賢 Elaine Wong"
+```json
+{
+  "Exh": { "en": "Non solo by nProjekt: 20C" },
+  "ExhPeriod": "2021.08.06 - 2021.08.29",
+  "Artists": [
+    { "tc": "黃淑賢", "sc": "黄淑贤", "en": "Elaine Wong" }
+  ]
+}
 ```
 
 ---

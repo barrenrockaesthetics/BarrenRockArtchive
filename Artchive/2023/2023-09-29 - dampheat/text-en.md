@@ -1,7 +1,9 @@
 # Notice of missing persons: Art review as a means to look for Hong Kong contemporary art audiences
 
-```
-Publication: "Damp Heat: Hong Kong Art Writing Attitude"
+```json
+{
+  "Publication": { "tc": "濕熱–香港藝文態度", "sc": "湿热–香港艺文态度", "en": "Damp Heat: Hong Kong Art Writing Attitude" }
+}
 ```
 
 ---

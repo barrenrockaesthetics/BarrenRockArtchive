@@ -1,8 +1,10 @@
 # 策展的關係美學
 
-```
-Exh: "溫床"
-Space: "WURE AREA"
+```json
+{
+  "Exh": { "tc": "溫床", "sc": "温床" },
+  "Space": { "en": "WURE AREA" }
+}
 ```
 
 ---

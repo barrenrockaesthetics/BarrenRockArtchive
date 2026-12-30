@@ -1,11 +1,14 @@
 # After Enso, — Sound Form 2021: Present_Present (2021)
 
-```
-Perf: "After Enso, — Sound Form 2021: Present_Present"
-PerfDay: "2021.10.31"
-Venue: "大館 F Hall, Tai Kwun"
-Artists: 
-- "林建霖 Kin LAM"
+```json
+{
+  "Perf": { "en": "After Enso, — Sound Form 2021: Present_Present" },
+  "PerfDay": "2021.10.31",
+  "Venue": { "tc": "大館 F Hall", "sc": "大馆 F Hall", "en": "F Hall, Tai Kwun" },
+  "Artists": [
+    { "tc": "林建霖", "sc": "林建霖", "en": "Kin LAM" }
+  ]
+}
 ```
 
 ---

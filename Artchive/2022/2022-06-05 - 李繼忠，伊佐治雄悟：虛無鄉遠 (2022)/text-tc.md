@@ -1,13 +1,16 @@
 # 李繼忠，伊佐治雄悟：虛無鄉遠 (2022)
 
-```
-Exh: "再紡東亞系列二：邊織邊拆的網"
-ExhPeriod: "2022-04-02 - 2022-08-07"
-Space: "六廠 CHAT"
-Artwork: "虛無鄉遠"
-Artists: 
-- "李繼忠 LEE Kai Chung"
-- "伊佐治雄悟 ISAJI Yugo"
+```json
+{
+  "Exh": { "tc": "再紡東亞系列二：邊織邊拆的網", "sc": "再纺东亚系列二：边织边拆的网" },
+  "ExhPeriod": "2022-04-02 - 2022-08-07",
+  "Space": { "tc": "六廠", "sc": "六厂", "en": "CHAT" },
+  "Artwork": { "tc": "虛無鄉遠", "sc": "虚无乡远" },
+  "Artists": [
+    { "tc": "李繼忠", "sc": "李继忠", "en": "LEE Kai Chung" },
+    { "tc": "伊佐治雄悟", "sc": "伊佐治雄悟", "en": "ISAJI Yugo" }
+  ]
+}
 ```
 
 ---

@@ -1,10 +1,13 @@
 # Dune (2021)
 
-```
-Film: "Dune"
-FilmYear: "2021"
-Directors: 
-- "Denis Villeneuve"
+```json
+{
+  "Film": { "en": "Dune" },
+  "FilmYear": "2021",
+  "Directors": [
+    { "en": "Denis Villeneuve" }
+  ]
+}
 ```
 
 ---

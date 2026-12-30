@@ -1,13 +1,17 @@
 # Salmon, サーモン, 鮭 (さけ)
 
-```
-Artworks:
-- "breeding migration – made in…"
-- "Holdout"
-- "breeding migration exp. 2"
-- "No Trespassing (exp. 3 of breeding migration)"
-Artists:
-- "Zejing Rie Ye"
+```json
+{
+  "Artworks": [
+    { "en": "breeding migration – made in…" },
+    { "en": "Holdout" },
+    { "en": "breeding migration exp. 2" },
+    { "en": "No Trespassing (exp. 3 of breeding migration)" }
+  ],
+  "Artists": [
+    { "tc": "葉子菁", "sc": "叶子菁", "en": "Zejing Rie Ye" }
+  ]
+}
 ```
 
 ---

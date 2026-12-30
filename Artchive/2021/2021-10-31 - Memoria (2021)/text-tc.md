@@ -1,10 +1,13 @@
 # Memoria (2021)
 
-```
-Film: "Memoria"
-FilmYear: "2021"
-Directors: 
-- "Apichatpong Weerasethakul"
+```json
+{
+  "Film": { "en": "Memoria" },
+  "FilmYear": "2021",
+  "Directors": [
+    { "en": "Apichatpong Weerasethakul" }
+  ]
+}
 ```
 
 ---

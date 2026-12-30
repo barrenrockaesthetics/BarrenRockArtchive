@@ -1,20 +1,24 @@
 # 演練未來？
 
-```
-Exh: "後人類敘事 — 共存之地 Post-Human Narratives - The Co-existing Land"
-ExhPeriod: "2021.07.31 - 2021.09.05"
-Space: "牛棚藝術村 Cattle Depot Artist Village, Hong Kong"
-Artists: 
-- "倍帝愛波 Betty Apple"
-- "Florence LAM"
-- "何倩彤 HO Sin Tung"
-- "細倉真弓 HOSOKURA Mayumi"
-- "許思樂 HUI Sze Lok Serene"
-- "詹昫嵐 Liv TSIM"
-- "徐皓霖 TSUI Ho Lam"
-- "黃姬雪 WONG Kei Suet Ice"
-Curators: 
-- "高穎琳 Kobe KO"
+```json
+{
+  "Exh": { "tc": "後人類敘事 — 共存之地", "sc": "后人类叙事 — 共存之地", "en": "Post-Human Narratives - The Co-existing Land" },
+  "ExhPeriod": "2021.07.31 - 2021.09.05",
+  "Space": { "tc": "牛棚藝術村", "sc": "牛棚艺术村", "en": "Cattle Depot Artist Village, Hong Kong" },
+  "Artists": [
+    { "tc": "倍帝愛波", "sc": "倍帝爱波", "en": "Betty Apple" },
+    { "en": "Florence LAM" },
+    { "tc": "何倩彤", "sc": "何倩彤", "en": "HO Sin Tung" },
+    { "tc": "細倉真弓", "sc": "细仓真弓", "en": "HOSOKURA Mayumi" },
+    { "tc": "許思樂", "sc": "许思乐", "en": "HUI Sze Lok Serene" },
+    { "tc": "詹昫嵐", "sc": "詹昫岚", "en": "Liv TSIM" },
+    { "tc": "徐皓霖", "sc": "徐皓霖", "en": "TSUI Ho Lam" },
+    { "tc": "黃姬雪", "sc": "黄姬雪", "en": "WONG Kei Suet Ice" }
+  ],
+  "Curators": [
+    { "tc": "高穎琳", "sc": "高颖琳", "en": "Kobe KO" }
+  ]
+}
 ```
 
 ---

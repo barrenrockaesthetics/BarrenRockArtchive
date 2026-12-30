@@ -1,22 +1,25 @@
 # (原味) 計劃 2.0
 
-```
-Exh: "(原味) 計劃 2.0 Project (original) 2nd"
-ExhPeriod: "2023-10-20 - 2023-11-19"
-Space: "WURE AREA"
-Artists: 
-- "陳幗慧 Chan Kwok Wai"
-- "陳鑫洁 Chan Hing Kit"
-- "鍾栢熹 Chung Pak Hei"
-- "劉彥希 Lau jin ki"
-- "李尚儒 Lee Sheung Yu"
-- "李鈺禧 Harriet Li"
-- "凌以正 Ling Yee Ching"
-- "陸嘉瑩 Pyrce Luk"
-- "文凱盈 Bethany Man"
-- "潘子懷 Pun Tsz Wai"
-- "湯慧怡 Tong Wai Yi"
-- "謝傲俊 Phoenix Tse"
+```json
+{
+  "Exh": { "tc": "(原味) 計劃 2.0", "sc": "(原味) 计划 2.0", "en": "Project (original) 2nd" },
+  "ExhPeriod": "2023-10-20 - 2023-11-19",
+  "Space": { "en": "WURE AREA" },
+  "Artists": [
+    { "tc": "陳幗慧", "sc": "陈帼慧", "en": "Chan Kwok Wai" },
+    { "tc": "陳鑫洁", "sc": "陈鑫洁", "en": "Chan Hing Kit" },
+    { "tc": "鍾栢熹", "sc": "钟柏熹", "en": "Chung Pak Hei" },
+    { "tc": "劉彥希", "sc": "刘彦希", "en": "Lau jin ki" },
+    { "tc": "李尚儒", "sc": "李尚儒", "en": "Lee Sheung Yu" },
+    { "tc": "李鈺禧", "sc": "李钰禧", "en": "Harriet Li" },
+    { "tc": "凌以正", "sc": "凌以正", "en": "Ling Yee Ching" },
+    { "tc": "陸嘉瑩", "sc": "陆嘉莹", "en": "Pyrce Luk" },
+    { "tc": "文凱盈", "sc": "文凯盈", "en": "Bethany Man" },
+    { "tc": "潘子懷", "sc": "潘子怀", "en": "Pun Tsz Wai" },
+    { "tc": "湯慧怡", "sc": "汤慧怡", "en": "Tong Wai Yi" },
+    { "tc": "謝傲俊", "sc": "谢傲俊", "en": "Phoenix Tse" }
+  ]
+}
 ```
 
 ---

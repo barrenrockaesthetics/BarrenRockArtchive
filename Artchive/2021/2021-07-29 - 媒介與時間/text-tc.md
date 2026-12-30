@@ -1,22 +1,31 @@
 # 媒介與時間
 
+```json
+{
+  "Exh": { "tc": "王昱珊個人作品展|漂浮日誌", "sc": "王昱珊个人作品展|漂浮日志" },
+  "ExhPeriod": "2021-04-03 - 2021-04-30",
+  "Space": { "tc": "艺鵠", "sc": "艺鹄", "en": "ACO Art Space" },
+  "Artists": [
+    { "tc": "王昱珊", "sc": "王昱珊" }
+  ]
+}
 ```
-Exh: "王昱珊個人作品展|漂浮日誌"
-ExhPeriod: "2021-04-03 - 2021-04-30"
-Space: "艺鵠 ACO Art Space"
-Artists: 
-- "王昱珊"
+```json
+{
+  "Exh": { "tc": "夜夜嗚", "sc": "夜夜呜", "en": "Nightbirds" },
+  "ExhPeriod": "2021-05-21 - 2021-06-19",
+  "Space": { "tc": "安全口", "sc": "安全口", "en": "Gallery Exit" },
+  "Artists": [
+    { "tc": "鄧廣燊", "sc": "邓广燊" }
+  ]
+}
 ```
-```
-Exh: "夜夜嗚 Nightbirds"
-ExhPeriod: "2021-05-21 - 2021-06-19"
-Space: "安全口 Gallery Exit"
-Artists: 
-- "鄧廣燊"
-```
-```
-Artists: 
-- "四美美學"
+```json
+{
+  "Artists": [
+    { "tc": "四美美學", "sc": "四美美学" }
+  ]
+}
 ```
 
 ---

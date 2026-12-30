@@ -1,23 +1,32 @@
 # 【現場筆記 Live Notes】Live Together Club (2026.09.19)
 
+```json
+{
+  "Perf": { "en": "Touch me, draw me" },
+  "PerfDay": "2026.09.19",
+  "Artists": [
+    { "tc": "李偉能", "sc": "李伟能", "en": "Joseph LEE" }
+  ]
+}
 ```
-Perf: "Touch me, draw me"
-PerfDay: "2026.09.19"
-Artists: 
-- "李偉能 Joseph LEE"
+```json
+{
+  "Perf": { "en": "PERMANENTLY UNLANDED Section 1: wrapped in It’s been good (Graits!), Section 2: (adapted version), Section 3: “But it feels like your second home, right?” She asked." },
+  "PerfDay": "2026.09.19",
+  "Artists": [
+    { "tc": "黃姬雪", "sc": "黄姬雪", "en": "WONG Kei Suet Ice" }
+  ]
+}
 ```
-```
-Perf: "PERMANENTLY UNLANDED Section 1: wrapped in It’s been good (Graits!), Section 2: (adapted version), Section 3: “But it feels like your second home, right?” She asked."
-PerfDay: "2026.09.19"
-Artists: 
-- "黃姬雪 WONG Kei Suet Ice"
-```
-```
-Perf: "temporary balance"
-PerfDay: "2026.09.19"
-Artists: 
-- "高穎琳 Kobe KO"
-- "凌中雲 Kevin LING"
+```json
+{
+  "Perf": { "en": "temporary balance" },
+  "PerfDay": "2026.09.19",
+  "Artists": [
+    { "tc": "高穎琳", "sc": "高颖琳", "en": "Kobe KO" },
+    { "tc": "凌中雲", "sc": "凌中云", "en": "Kevin LING" }
+  ]
+}
 ```
 
 ---

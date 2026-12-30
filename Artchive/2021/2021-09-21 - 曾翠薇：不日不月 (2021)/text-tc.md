@@ -1,11 +1,14 @@
 # 曾翠薇：不日不月 (2021)
 
-```
-Exh: "不日不月"
-ExhPeriod: "2021.09.18 - 2021.10.30"
-Space: "Karin Weber Gallery"
-Artists: 
-- "曾翠薇 TSANG Chui Mei"
+```json
+{
+  "Exh": { "tc": "不日不月", "sc": "不日不月" },
+  "ExhPeriod": "2021.09.18 - 2021.10.30",
+  "Space": { "en": "Karin Weber Gallery" },
+  "Artists": [
+    { "tc": "曾翠薇", "sc": "曾翠薇", "en": "TSANG Chui Mei" }
+  ]
+}
 ```
 
 ---
